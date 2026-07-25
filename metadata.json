@@ -1,0 +1,6 @@
+{
+  "name": "Earth Connect Puzzle",
+  "description": "A luxury space-themed mobile puzzle game prototype with 3D Globe restoration gameplay, planet expansions, interactive puzzle drag-and-drop, level progression, and cosmic UI transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
